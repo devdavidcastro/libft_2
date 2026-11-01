@@ -6,7 +6,7 @@
 #    By: damuniz <damuniz@student.42.fr>            +#+  +:+       +#+         #
 #                                                 +#+#+#+#+#+   +#+            #
 #    Created: 2026/11/01 13:07:45 by damuniz           #+#    #+#              #
-#    Updated: 2026/11/01 13:59:19 by damuniz          ###   ########.fr        #
+#    Updated: 2026/11/01 15:17:04 by damuniz          ###   ########.fr        #
 #                                                                              #
 # **************************************************************************** #
 
@@ -31,9 +31,11 @@ ${NAME}: ${OBJS}
 all: ${NAME}
 
 clean:
+	${RM} ${OBJS}
 
-fclean:
+fclean: clean
+	${RM} ${NAME}
 
-re:
+re: fclean all
 
 .PHONY: all clean fclean re
