@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   ft_strlcat.c                                       :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: damuniz <damuniz@student.42.fr>            +#+  +:+       +#+        */
+/*   By: castro <castro@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/02 09:49:48 by damuniz           #+#    #+#             */
-/*   Updated: 2026/11/02 10:54:06 by damuniz          ###   ########.fr       */
+/*   Updated: 2026/11/02 14:26:02 by castro           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,30 +14,34 @@
 
 size_t	ft_strlcat(char *dst, const char *src, size_t size)
 {
-	size_t	len;
+	size_t	len_dest;
+	size_t	len_src;
 	size_t	i;
-	size_t	i_len;
+	size_t	original_len_dest;
 
-	len = ft_strlen(dst);
+	len_src = ft_strlen(src);
 	i = 0;
-	i_len = len;
-	if (size == 0)
-		return (len);
-	while (src[i] && i < (size - len - 1))
+	len_dest = 0;
+	while (len_dest < size && dst[len_dest] != '\0')
+		len_dest++;
+	if (len_dest == size)
+		return (size + len_src);
+	original_len_dest = len_dest;
+	while (src[i] && i < (size - len_dest - 1))
 	{
-		dst[i_len] = src[i];
+		dst[len_dest] = src[i];
 		i++;
-		i_len++;
+		len_dest++;
 	}
-	dst[i_len] = '\0';
-	return (len);
+	dst[len_dest] = '\0';
+	return (original_len_dest + len_src);
 }
 
 #include <stdio.h>
 int	main(void)
 {
 	char origem[100] = "David";
-	char dest[100] = "a";
+	char dest[100] = "ads";
 
 	ft_strlcat(dest, origem, 5);
 	printf("%s\n", dest);
