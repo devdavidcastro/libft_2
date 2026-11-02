@@ -3,41 +3,40 @@
 /*                                                        :::      ::::::::   */
 /*   ft_strlcpy.c                                       :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: castro <castro@student.42.fr>              +#+  +:+       +#+        */
+/*   By: damuniz <damuniz@student.42.fr>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/11/02 08:07:01 by castro            #+#    #+#             */
-/*   Updated: 2026/11/02 08:24:01 by castro           ###   ########.fr       */
+/*   Created: 2026/11/02 09:43:08 by damuniz           #+#    #+#             */
+/*   Updated: 2026/11/02 10:43:58 by damuniz          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
-int	ft_strlcpy(char *dst, char *src, size_t size)
+size_t	ft_strlcpy(char *dst,const char *src, size_t size)
 {
-	int	len;
+	size_t	len;
 	size_t	i;
 
 	len = ft_strlen(src);
 	i = 0;
-	if (size > 0)
+	if (size == 0)
+		return (len);
+	while (src[i] != '\0' && (i < (size -1)))
 	{
-		while ((i < (size -1)) && src[i])
-		{
-			dst[i] = src[i];
-			i++;
-		}
+		dst[i] = src[i];
+		i++;
 	}
 	dst[i] = '\0';
 	return (len);
 }
-
+/*
 #include <stdio.h>
 int	main(void)
 {
-	char *origem = "David";
-	char *dest = "";
+	char origem[100] = "David";
+	char dest[100] = "";
 
-	ft_strlcpy(dest, origem, 3);
+	ft_strlcpy(dest, origem, 6);
 	printf("%s\n", dest);
 	return (0);
-}
+}*/

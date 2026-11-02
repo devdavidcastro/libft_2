@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   libft.h                                            :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: castro <castro@student.42.fr>              +#+  +:+       +#+        */
+/*   By: damuniz <damuniz@student.42.fr>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/02 07:04:08 by castro            #+#    #+#             */
-/*   Updated: 2026/11/02 08:06:04 by castro           ###   ########.fr       */
+/*   Updated: 2026/11/02 10:48:08 by damuniz          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -27,6 +27,7 @@ int	ft_isprint(int c);
 
 int	ft_toupper(int c);
 int	ft_tolower(int c);
-int	ft_strlen(char *str);
+size_t	ft_strlen(char *str);
+size_t	ft_strlcpy(char *dst, char *src, size_t size);
 
 #endif
