@@ -6,7 +6,7 @@
 /*   By: castro <castro@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/02 07:04:08 by castro            #+#    #+#             */
-/*   Updated: 2026/11/02 07:05:06 by castro           ###   ########.fr       */
+/*   Updated: 2026/11/02 07:47:59 by castro           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -18,5 +18,11 @@
 #include <stdlib.h>
 #include <stddef.h>
 #include <stdint.h>
+
+int	ft_isalpha(int c);
+int	ft_isdigit(int c);
+int	ft_isalnum(int c);
+int	ft_isascii(int c);
+int	ft_isprint(int c);
 
 #endif
