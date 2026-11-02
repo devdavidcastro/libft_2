@@ -3,10 +3,10 @@
 #                                                         :::      ::::::::    #
 #    Makefile                                           :+:      :+:    :+:    #
 #                                                     +:+ +:+         +:+      #
-#    By: damuniz <damuniz@student.42.fr>            +#+  +:+       +#+         #
+#    By: castro <castro@student.42.fr>              +#+  +:+       +#+         #
 #                                                 +#+#+#+#+#+   +#+            #
 #    Created: 2026/11/01 13:07:45 by damuniz           #+#    #+#              #
-#    Updated: 2026/11/01 15:17:04 by damuniz          ###   ########.fr        #
+#    Updated: 2026/11/02 07:10:44 by castro           ###   ########.fr        #
 #                                                                              #
 # **************************************************************************** #
 
@@ -25,9 +25,11 @@ OBJS = ${SRCS:.c=.o}
 .c.o:
 	${CC} ${CFLAGS} -c $< -o $@
 
+$(OBJS): libft.h
+
 ${NAME}: ${OBJS}
 	ar rc ${NAME} ${OBJS}
-	
+
 all: ${NAME}
 
 clean:
