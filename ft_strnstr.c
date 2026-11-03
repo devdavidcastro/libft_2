@@ -6,7 +6,7 @@
 /*   By: castro <castro@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/03 09:14:48 by castro            #+#    #+#             */
-/*   Updated: 2026/11/03 09:34:08 by castro           ###   ########.fr       */
+/*   Updated: 2026/11/03 09:44:03 by castro           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -33,9 +33,16 @@ char	*ft_strnstr(const char *big, const char *little, size_t len)
 	}
 	return (NULL);
 }
-
+*/
 #include <stdio.h>
 int	main(void)
 {
+	char	*big = "abcdefghij";
+	char	*little = "def";
+
+	if (ft_strnstr(big, little, 2) == NULL)
+		printf("Null return\n");
+	else
+		printf("%s\n", ft_strnstr(big, little, 2));
 	return (0);
 }
