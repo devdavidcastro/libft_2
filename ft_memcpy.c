@@ -6,7 +6,7 @@
 /*   By: damuniz <damuniz@student.42.fr>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/03 11:23:54 by damuniz           #+#    #+#             */
-/*   Updated: 2026/11/03 12:52:27 by damuniz          ###   ########.fr       */
+/*   Updated: 2026/11/03 13:01:37 by damuniz          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -16,7 +16,7 @@
 void	*ft_memcpy(void *dest, const void *src, size_t n)
 {
 	size_t	i;
-	const char *source;
+	const unsigned char *source;
 	unsigned char *destine;
 	
 	source = (const unsigned char *)src;
