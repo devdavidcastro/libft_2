@@ -6,7 +6,7 @@
 /*   By: castro <castro@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/03 09:14:48 by castro            #+#    #+#             */
-/*   Updated: 2026/11/03 09:23:34 by castro           ###   ########.fr       */
+/*   Updated: 2026/11/03 09:34:08 by castro           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -17,15 +17,25 @@ char	*ft_strnstr(const char *big, const char *little, size_t len)
 	size_t	i;
 	size_t	k;
 
-	if (*little == "")
-		return (*big);
-	if (len == 0)
-		return (NULL);
+	if (little[0] == '\0')
+		return ((char *)big);
 	i = 0;
 	while (i < len && big[i])
 	{
+		k = 0;
+		while ((i + k) < len && big[i + k] == little[k])
+		{
+			if (little[k + 1] == '\0')
+				return ((char *)&big[i]);
+			k++;
+		}
 		i++;
-		k = i + 1;
-		
 	}
+	return (NULL);
+}
+
+#include <stdio.h>
+int	main(void)
+{
+	return (0);
 }
