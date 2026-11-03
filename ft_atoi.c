@@ -6,7 +6,7 @@
 /*   By: castro <castro@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/03 09:05:58 by castro            #+#    #+#             */
-/*   Updated: 2026/11/03 09:13:23 by castro           ###   ########.fr       */
+/*   Updated: 2026/11/03 14:49:02 by castro           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -36,10 +36,10 @@ int	ft_atoi(const char *str)
 	}
 	return (sum * sign);
 }
-
+/*
 #include <stdio.h>
 int	main(void)
 {
 	printf("%d\n", ft_atoi("  		-++-+2154a3515"));
 	return (0);
-}
+}*/

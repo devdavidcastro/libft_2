@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   ft_memcpy.c                                        :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: damuniz <damuniz@student.42.fr>            +#+  +:+       +#+        */
+/*   By: castro <castro@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/03 11:23:54 by damuniz           #+#    #+#             */
-/*   Updated: 2026/11/03 13:01:37 by damuniz          ###   ########.fr       */
+/*   Updated: 2026/11/03 14:44:02 by castro           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -15,10 +15,10 @@
 // Copies n bytes from the source memory to the destination memory.
 void	*ft_memcpy(void *dest, const void *src, size_t n)
 {
-	size_t	i;
-	const unsigned char *source;
-	unsigned char *destine;
-	
+	size_t				i;
+	const unsigned char	*source;
+	unsigned char		*destine;
+
 	source = (const unsigned char *)src;
 	destine = (unsigned char *)dest;
 	i = 0;
@@ -37,7 +37,7 @@ int	main(void)
 {
 	char	s1[] = "aaaaaaaaaa";
 	char	s2[] = "0123456789";
-	
+
 	ft_memcpy(s2, s1, 3);
 	int	i = 0;
 	while (i < 10)
