@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   ft_strlcat.c                                       :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: castro <castro@student.42.fr>              +#+  +:+       +#+        */
+/*   By: damuniz <damuniz@student.42.fr>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/02 09:49:48 by damuniz           #+#    #+#             */
-/*   Updated: 2026/11/02 14:26:02 by castro           ###   ########.fr       */
+/*   Updated: 2026/11/03 10:39:29 by damuniz          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -36,7 +36,7 @@ size_t	ft_strlcat(char *dst, const char *src, size_t size)
 	dst[len_dest] = '\0';
 	return (original_len_dest + len_src);
 }
-
+/*
 #include <stdio.h>
 int	main(void)
 {
@@ -46,4 +46,4 @@ int	main(void)
 	ft_strlcat(dest, origem, 5);
 	printf("%s\n", dest);
 	return (0);
-}
+}*/
