@@ -6,7 +6,7 @@
 /*   By: castro <castro@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/02 07:04:08 by castro            #+#    #+#             */
-/*   Updated: 2026/11/04 12:32:53 by castro           ###   ########.fr       */
+/*   Updated: 2026/11/04 12:53:10 by castro           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -19,6 +19,7 @@
 #include <stddef.h>
 #include <stdint.h>
 
+//part 1
 int		ft_isalpha(int c);
 int		ft_isdigit(int c);
 int		ft_isalnum(int c);
@@ -43,5 +44,9 @@ void	*ft_memchr(const void *s, int c, size_t n);
 int		ft_memcmp(const void *s1, const void *s2, size_t n);
 
 void	*calloc(size_t n, size_t size);
+char	*ft_strdup(const char *s);
+
+//part 2
+char	*ft_substr(char const *s, unsigned int start, size_t len);
 
 #endif
