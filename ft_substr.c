@@ -6,7 +6,7 @@
 /*   By: castro <castro@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/04 12:52:05 by castro            #+#    #+#             */
-/*   Updated: 2026/11/04 13:09:28 by castro           ###   ########.fr       */
+/*   Updated: 2026/11/06 14:55:55 by castro           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -15,10 +15,13 @@
 // Copies part of a string starting at a given index.
 char	*ft_substr(char const *s, unsigned int start, size_t len)
 {
+	size_t	len_s;
 	char	*arr;
-	size_t	i;
+	size_t	len_sub;
 
-	if (start >= ft_strlen(s))
+	len_sub = 0;
+	len_s = ft_strlen(s);
+	if (start >= len_s)
 	{
 		arr = malloc(sizeof(char));
 		if (arr == NULL)
@@ -26,17 +29,16 @@ char	*ft_substr(char const *s, unsigned int start, size_t len)
 		arr[0] = '\0';
 		return (arr);
 	}
-	arr = malloc(sizeof(char) * len + 1);
+	if (len < (len_s - start))
+		len_sub = len;
+	else
+	{
+		len_sub = len_s - start;
+	}
+	arr = malloc(sizeof(char) * (len_sub + 1));
 	if (arr == NULL)
 		return (NULL);
-	i = 0;
-	while (i < len && s[start])
-	{
-		arr[i] = s[start];
-		i++;
-		start++;
-	}
-	arr[i] = '\0';
+	ft_strlcpy(arr, (s + start), len_sub + 1);
 	return (arr);
 }
 /*

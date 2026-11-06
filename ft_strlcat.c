@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   ft_strlcat.c                                       :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: damuniz <damuniz@student.42.fr>            +#+  +:+       +#+        */
+/*   By: castro <castro@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/02 09:49:48 by damuniz           #+#    #+#             */
-/*   Updated: 2026/11/03 10:39:29 by damuniz          ###   ########.fr       */
+/*   Updated: 2026/11/06 15:19:11 by castro           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -27,23 +27,21 @@ size_t	ft_strlcat(char *dst, const char *src, size_t size)
 	if (len_dest == size)
 		return (size + len_src);
 	original_len_dest = len_dest;
-	while (src[i] && i < (size - len_dest - 1))
+	while (src[i] && len_dest + i < size - 1)
 	{
-		dst[len_dest] = src[i];
+		dst[len_dest + i] = src[i];
 		i++;
-		len_dest++;
 	}
-	dst[len_dest] = '\0';
+	dst[len_dest + i] = '\0';
 	return (original_len_dest + len_src);
 }
 /*
-#include <stdio.h>
 int	main(void)
 {
-	char origem[100] = "David";
-	char dest[100] = "ads";
+	char origem[100] = "123";
+	char dest[100] = "";
 
-	ft_strlcat(dest, origem, 5);
+	ft_strlcat(dest, origem, 3);
 	printf("%s\n", dest);
 	return (0);
 }*/
