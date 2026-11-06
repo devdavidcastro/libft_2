@@ -6,29 +6,79 @@
 /*   By: castro <castro@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/05 12:38:13 by damuniz           #+#    #+#             */
-/*   Updated: 2026/11/06 11:05:41 by castro           ###   ########.fr       */
+/*   Updated: 2026/11/06 12:31:15 by castro           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
-char	*ft_itoa(int n)
+static int	ft_count_digits(int n)
 {
-	//char	*digit;
-	int		count;
+	long int	num;
+	int			count;
 
+	num = n;
 	count = 0;
-	while (n > 9)
+	if (num == 0)
+		return (1);
+	if (num < 0)
 	{
-		n = n / 10;
+		count++;
+		num *= -1;
+	}
+	while (num > 0)
+	{
+		num = num / 10;
 		count++;
 	}
-	return ();
+	return (count);
 }
 
+static char	*ft_malloc_mem(int len)
+{
+	char	*arr;
+
+	arr = malloc(sizeof(char) * (len + 1));
+	if (arr == NULL)
+		return (NULL);
+	return (arr);
+}
+
+char	*ft_itoa(int n)
+{
+	int long	number;
+	char		*arr;
+	int			indice;
+	int			signal;
+	int			len;
+
+	number = n;
+	signal = 0;
+	len = ft_count_digits(number);
+	indice = len - 1;
+	arr = ft_malloc_mem(len);
+	arr[len] = '\0';
+	if (number < 0)
+	{
+		arr[0] = '-';
+		number *= -1;
+		signal = 1;
+	}
+	while (indice >= signal)
+	{
+		arr[indice] = (number % 10) + '0';
+		number = number / 10;
+		indice--;
+	}
+	return (arr);
+}
+/*
 #include <stdio.h>
 int	main(void)
 {
-	printf("%d\n", ft_itoa(1000));
+	printf("%s\n", ft_itoa(-1234));
+	printf("%s\n", ft_itoa(154444));
+	printf("%s\n", ft_itoa(-1213234));
+	printf("%s\n", ft_itoa(2222));
 	return (0);
-}
+}*/
