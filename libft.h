@@ -3,21 +3,20 @@
 /*                                                        :::      ::::::::   */
 /*   libft.h                                            :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: damuniz <damuniz@student.42.fr>            +#+  +:+       +#+        */
+/*   By: castro <castro@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/02 07:04:08 by castro            #+#    #+#             */
-/*   Updated: 2026/11/05 12:38:43 by damuniz          ###   ########.fr       */
+/*   Updated: 2026/11/06 11:16:56 by castro           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #ifndef LIBFT_H
 # define LIBFT_H
-
-#include <stdio.h>
-#include <unistd.h>
-#include <stdlib.h>
-#include <stddef.h>
-#include <stdint.h>
+# include <stdio.h>
+# include <unistd.h>
+# include <stdlib.h>
+# include <stddef.h>
+# include <stdint.h>
 
 //part 1
 int		ft_isalpha(int c);

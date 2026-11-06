@@ -6,7 +6,7 @@
 /*   By: castro <castro@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/04 13:49:20 by castro            #+#    #+#             */
-/*   Updated: 2026/11/04 15:17:37 by castro           ###   ########.fr       */
+/*   Updated: 2026/11/06 10:48:57 by castro           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -20,7 +20,7 @@ static size_t	ft_start(const char *s1, const char *set)
 	while (s1[i])
 	{
 		if (!ft_strchr(set, s1[i]))
-			break;
+			break ;
 		i++;
 	}
 	return (i);
@@ -34,7 +34,7 @@ static size_t	ft_end(const char *s1, const char *set)
 	while (i > 0)
 	{
 		if (!ft_strchr(set, s1[i]))
-			break;
+			break ;
 		i--;
 	}
 	i++;

@@ -6,7 +6,7 @@
 /*   By: castro <castro@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/04 13:12:10 by castro            #+#    #+#             */
-/*   Updated: 2026/11/04 13:43:05 by castro           ###   ########.fr       */
+/*   Updated: 2026/11/06 10:48:08 by castro           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -18,7 +18,6 @@ char	*ft_strjoin(char const *s1, char const *s2)
 	size_t	len1;
 	size_t	len2;
 	size_t	i;
-	size_t	i2;
 
 	len1 = ft_strlen(s1);
 	len2 = ft_strlen(s2);
@@ -31,12 +30,10 @@ char	*ft_strjoin(char const *s1, char const *s2)
 		arr[i] = s1[i];
 		i++;
 	}
-	i2 = 0;
 	while (i < (len1 + len2))
 	{
-		arr[i] = s2[i2];
+		arr[i] = s2[i - len1];
 		i++;
-		i2++;
 	}
 	arr[i] = '\0';
 	return (arr);

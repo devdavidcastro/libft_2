@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   ft_itoa.c                                          :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: damuniz <damuniz@student.42.fr>            +#+  +:+       +#+        */
+/*   By: castro <castro@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/05 12:38:13 by damuniz           #+#    #+#             */
-/*   Updated: 2026/11/05 12:42:35 by damuniz          ###   ########.fr       */
+/*   Updated: 2026/11/06 11:05:41 by castro           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,13 +14,21 @@
 
 char	*ft_itoa(int n)
 {
-	char	digit;
-	int		len;
+	//char	*digit;
+	int		count;
 
-	len = 0;
+	count = 0;
 	while (n > 9)
 	{
 		n = n / 10;
-		len++;
+		count++;
 	}
+	return ();
+}
+
+#include <stdio.h>
+int	main(void)
+{
+	printf("%d\n", ft_itoa(1000));
+	return (0);
 }

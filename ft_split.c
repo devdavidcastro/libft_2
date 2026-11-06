@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   ft_split.c                                         :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: damuniz <damuniz@student.42.fr>            +#+  +:+       +#+        */
+/*   By: castro <castro@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/05 10:29:00 by damuniz           #+#    #+#             */
-/*   Updated: 2026/11/05 12:36:03 by damuniz          ###   ########.fr       */
+/*   Updated: 2026/11/06 10:41:14 by castro           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -16,7 +16,7 @@ static size_t	ft_count_words(char const *str, char c)
 {
 	size_t	i;
 	size_t	count;
-	
+
 	i = 0;
 	count = 0;
 	if (str == NULL)
@@ -53,7 +53,7 @@ static int	ft_fill_array(char const *s, char c, char **arr)
 	j = 0;
 	start = 0;
 	while (s[i])
-	{		
+	{
 		if (s[i] != c)
 		{
 			if (i == 0 || s[i - 1] == c)
@@ -64,7 +64,6 @@ static int	ft_fill_array(char const *s, char c, char **arr)
 			if (arr[j] == NULL)
 				return (0);
 			j++;
-			
 		}
 		i++;
 	}
@@ -76,7 +75,7 @@ char	**ft_split(char const *s, char c)
 {
 	size_t	len;
 	char	**arr;
-	
+
 	if (s == NULL)
 		return (NULL);
 	len = ft_count_words(s, c);
