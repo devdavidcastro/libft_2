@@ -6,13 +6,13 @@
 /*   By: castro <castro@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/06 12:35:21 by castro            #+#    #+#             */
-/*   Updated: 2026/11/06 12:54:43 by castro           ###   ########.fr       */
+/*   Updated: 2026/11/06 12:58:59 by castro           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
-// Applies a function to each string character.
+// Applies a function to each character, creating a new string.
 char	*ft_strmapi(char const *s, char (*f)(unsigned int, char))
 {
 	char	*arr;
