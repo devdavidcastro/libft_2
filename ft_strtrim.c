@@ -6,12 +6,13 @@
 /*   By: castro <castro@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/04 13:49:20 by castro            #+#    #+#             */
-/*   Updated: 2026/11/06 10:48:57 by castro           ###   ########.fr       */
+/*   Updated: 2026/11/06 15:48:27 by castro           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
+// Gets the trimmed string length and allocates memory.
 static size_t	ft_start(const char *s1, const char *set)
 {
 	size_t	i;
@@ -33,11 +34,10 @@ static size_t	ft_end(const char *s1, const char *set)
 	i = ft_strlen(s1);
 	while (i > 0)
 	{
-		if (!ft_strchr(set, s1[i]))
+		if (!ft_strchr(set, s1[i - 1]))
 			break ;
 		i--;
 	}
-	i++;
 	return (i);
 }
 

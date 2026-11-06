@@ -6,7 +6,7 @@
 /*   By: castro <castro@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/05 10:29:00 by damuniz           #+#    #+#             */
-/*   Updated: 2026/11/06 10:41:14 by castro           ###   ########.fr       */
+/*   Updated: 2026/11/06 16:16:51 by castro           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -65,7 +65,8 @@ static int	ft_fill_array(char const *s, char c, char **arr)
 				return (0);
 			j++;
 		}
-		i++;
+		if (s[i])
+			i++;
 	}
 	arr[j] = NULL;
 	return (1);
@@ -87,8 +88,8 @@ char	**ft_split(char const *s, char c)
 #include <stdio.h>
 int	main(void)
 {
-	char	str[] = "abc*abc*abc*abc*";
-	char	c = '*';
+	char	str[] = "teste,abc,teste";
+	char	c = '\0';
 	char **total = ft_split(str, c);
 
 	size_t	i = 0;
