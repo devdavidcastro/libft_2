@@ -6,12 +6,13 @@
 /*   By: damuniz <damuniz@student.42.fr>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/08 14:49:21 by damuniz           #+#    #+#             */
-/*   Updated: 2026/11/08 15:11:08 by damuniz          ###   ########.fr       */
+/*   Updated: 2026/11/08 16:24:25 by damuniz          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
+// Creates a new list node
 t_list	*ft_lstnew(void *content)
 {
 	t_list	*node;
@@ -21,7 +22,7 @@ t_list	*ft_lstnew(void *content)
 		return (NULL);
 	node->content = content;
 	node->next = NULL;
-	return (node);	
+	return (node);
 }
 /*
 int	main(void)
