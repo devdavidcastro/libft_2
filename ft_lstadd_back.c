@@ -6,7 +6,7 @@
 /*   By: damuniz <damuniz@student.42.fr>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/08 17:57:03 by damuniz           #+#    #+#             */
-/*   Updated: 2026/11/08 18:25:19 by damuniz          ###   ########.fr       */
+/*   Updated: 2026/11/08 18:26:11 by damuniz          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -29,7 +29,7 @@ void	ft_lstadd_back(t_list **lst, t_list *new)
 		node->next = new;
 	}
 }
-
+/*
 int	main(void)
 {
 	int	x = 30;
@@ -52,4 +52,4 @@ int	main(void)
 		a = a->next;
 	}
 	return (0);
-}
+}*/
