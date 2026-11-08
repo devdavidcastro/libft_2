@@ -6,7 +6,7 @@
 /*   By: damuniz <damuniz@student.42.fr>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/08 18:38:00 by damuniz           #+#    #+#             */
-/*   Updated: 2026/11/08 19:37:04 by damuniz          ###   ########.fr       */
+/*   Updated: 2026/11/08 19:45:56 by damuniz          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,6 +14,8 @@
 
 void	ft_lstdelone(t_list *lst, void (*del)(void*))
 {
+	if (!lst || !del)
+		return ;
 	del(lst->content);
 	free(lst);
 }
