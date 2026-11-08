@@ -1,0 +1,34 @@
+/* ************************************************************************** */
+/*                                                                            */
+/*                                                        :::      ::::::::   */
+/*   ft_lstdelone.c                                     :+:      :+:    :+:   */
+/*                                                    +:+ +:+         +:+     */
+/*   By: damuniz <damuniz@student.42.fr>            +#+  +:+       +#+        */
+/*                                                +#+#+#+#+#+   +#+           */
+/*   Created: 2026/11/08 18:38:00 by damuniz           #+#    #+#             */
+/*   Updated: 2026/11/08 19:37:04 by damuniz          ###   ########.fr       */
+/*                                                                            */
+/* ************************************************************************** */
+
+#include "libft.h"
+
+void	ft_lstdelone(t_list *lst, void (*del)(void*))
+{
+	del(lst->content);
+	free(lst);
+}
+/*
+int	main(void)
+{
+	t_list	*a;
+	int		*x;
+	x = malloc(sizeof(int) * 2);
+	x[0] = 42;
+
+	a = ft_lstnew(x);
+	printf("Antes: %d\n", *(int *)a->content);
+
+	ft_lstdelone(a, free);
+	printf("Nó eliminado!\n");
+	return (0);
+}*/
