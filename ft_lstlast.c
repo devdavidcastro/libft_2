@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   ft_lstlast.c                                       :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: damuniz <damuniz@student.42.fr>            +#+  +:+       +#+        */
+/*   By: castro <castro@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/08 17:20:53 by damuniz           #+#    #+#             */
-/*   Updated: 2026/11/08 17:56:50 by damuniz          ###   ########.fr       */
+/*   Updated: 2026/11/09 08:54:53 by castro           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -18,7 +18,7 @@ t_list	*ft_lstlast(t_list *lst)
 		return (NULL);
 	while (lst->next)
 	{
-		lst = lst->next;		
+		lst = lst->next;
 	}
 	return (lst);
 }
@@ -30,7 +30,7 @@ int	main(void)
 	int z = 10;
 	t_list *a;
 	t_list *b;
-	t_list *c;	
+	t_list *c;
 
 	a = ft_lstnew(&x);
 	b = ft_lstnew(&y);
@@ -39,6 +39,6 @@ int	main(void)
 	ft_lstadd_front(&a, c);
 
 	printf("%d\n", *(int *)ft_lstlast(a)->content);
-	
+
 	return (0);
 }*/

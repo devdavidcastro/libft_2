@@ -6,7 +6,7 @@
 /*   By: castro <castro@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/03 11:23:54 by damuniz           #+#    #+#             */
-/*   Updated: 2026/11/03 14:44:02 by castro           ###   ########.fr       */
+/*   Updated: 2026/11/09 09:22:53 by castro           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -19,11 +19,13 @@ void	*ft_memcpy(void *dest, const void *src, size_t n)
 	const unsigned char	*source;
 	unsigned char		*destine;
 
+	if (!n)
+		return (dest);
+	if (!dest && !src)
+		return (NULL);
 	source = (const unsigned char *)src;
 	destine = (unsigned char *)dest;
 	i = 0;
-	if (!dest && !src)
-		return (dest);
 	while (i < n)
 	{
 		destine[i] = source[i];
