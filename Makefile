@@ -6,7 +6,7 @@
 #    By: castro <castro@student.42.fr>              +#+  +:+       +#+         #
 #                                                 +#+#+#+#+#+   +#+            #
 #    Created: 2026/11/01 13:07:45 by damuniz           #+#    #+#              #
-#    Updated: 2026/11/09 09:13:17 by castro           ###   ########.fr        #
+#    Updated: 2026/11/09 14:17:37 by castro           ###   ########.fr        #
 #                                                                              #
 # **************************************************************************** #
 
@@ -57,7 +57,9 @@ SRCS = ft_isalpha.c \
 	   ft_lstlast.c \
 	   ft_lstadd_back.c \
 	   ft_lstdelone.c \
-	   ft_lstclear.c
+	   ft_lstclear.c \
+	   ft_lstiter.c \
+	   ft_lstmap.c
 
 OBJS = ${SRCS:.c=.o}
 

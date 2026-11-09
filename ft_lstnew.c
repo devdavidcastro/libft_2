@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   ft_lstnew.c                                        :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: damuniz <damuniz@student.42.fr>            +#+  +:+       +#+        */
+/*   By: castro <castro@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/08 14:49:21 by damuniz           #+#    #+#             */
-/*   Updated: 2026/11/08 16:24:25 by damuniz          ###   ########.fr       */
+/*   Updated: 2026/11/09 14:13:18 by castro           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -30,6 +30,6 @@ int	main(void)
 	int	x = 10;
 	t_list	*new;
 	new = ft_lstnew(&x);
-	printf("%d\n", *(int *)(new->content));	
-	return (0);	
+	printf("%d\n", *(int *)(new->content));
+	return (0);
 }*/

@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   ft_lstmap.c                                        :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: damuniz <damuniz@student.42.fr>            +#+  +:+       +#+        */
+/*   By: castro <castro@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/09 11:21:07 by damuniz           #+#    #+#             */
-/*   Updated: 2026/11/09 13:00:01 by damuniz          ###   ########.fr       */
+/*   Updated: 2026/11/09 14:13:34 by castro           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -16,31 +16,21 @@ t_list	*ft_lstmap(t_list *lst, void *(*f)(void *), void (*del)(void *))
 {
 	t_list	*new_list;
 	t_list	*new_node;
-	t_list	*temp;
 
 	if (!lst || !f || !del)
 		return (NULL);
 	new_list = NULL;
-	while(lst->next)
+	while (lst)
 	{
-		if (new_list == NULL)
+		new_node = ft_lstnew(f(lst->content));
+		if (!new_node)
 		{
-			new_list = ft_lstnew(f(lst->content));
-			if (new_list == NULL)
-				return (NULL);
-			temp = new_list;
+			del(new_node);
+			ft_lstclear(&new_list, del);
+			return (NULL);
 		}
-		else
-		{
-			new_node = ft_lstnew(f(lst->content));
-			if (new_node == NULL)
-			{
-				ft_lstclear(&new_list, del);
-				return (NULL);
-			}
-			temp->next = new_node;
-			temp = new_node;
-		}
+		ft_lstadd_back(&new_list, new_node);
 		lst = lst->next;
 	}
+	return (new_list);
 }
