@@ -6,7 +6,7 @@
 /*   By: castro <castro@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/05 12:38:13 by damuniz           #+#    #+#             */
-/*   Updated: 2026/11/06 12:31:15 by castro           ###   ########.fr       */
+/*   Updated: 2026/11/12 14:52:00 by castro           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -41,6 +41,7 @@ static char	*ft_malloc_mem(int len)
 	arr = malloc(sizeof(char) * (len + 1));
 	if (arr == NULL)
 		return (NULL);
+	arr[len] = '\0';
 	return (arr);
 }
 
@@ -57,7 +58,8 @@ char	*ft_itoa(int n)
 	len = ft_count_digits(number);
 	indice = len - 1;
 	arr = ft_malloc_mem(len);
-	arr[len] = '\0';
+	if (!arr)
+		return (NULL);
 	if (number < 0)
 	{
 		arr[0] = '-';
@@ -66,9 +68,8 @@ char	*ft_itoa(int n)
 	}
 	while (indice >= signal)
 	{
-		arr[indice] = (number % 10) + '0';
+		arr[indice--] = (number % 10) + '0';
 		number = number / 10;
-		indice--;
 	}
 	return (arr);
 }
