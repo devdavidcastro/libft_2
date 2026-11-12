@@ -6,82 +6,77 @@
 /*   By: castro <castro@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/05 10:29:00 by damuniz           #+#    #+#             */
-/*   Updated: 2026/11/06 16:16:51 by castro           ###   ########.fr       */
+/*   Updated: 2026/11/12 14:34:42 by castro           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
-static size_t	ft_count_words(char const *str, char c)
+static int	count_words(char const *s, char c)
 {
+	int		words;
 	size_t	i;
-	size_t	count;
 
 	i = 0;
-	count = 0;
-	if (str == NULL)
-		return (0);
-	while (str[i])
-	{
-		if (str[i] != c)
-		{
-			if (i == 0 || str[i - 1] == c)
-				count++;
-		}
-		i++;
-	}
-	return (count);
-}
-
-static char	**ft_allocate_array(size_t i)
-{
-	char	**arr;
-
-	arr = malloc(sizeof(char *) * (i + 1));
-	if (arr == NULL)
-		return (NULL);
-	return (arr);
-}
-
-static int	ft_fill_array(char const *s, char c, char **arr)
-{
-	size_t	i;
-	size_t	j;
-	size_t	start;
-
-	i = 0;
-	j = 0;
-	start = 0;
+	words = 0;
 	while (s[i])
 	{
-		if (s[i] != c)
-		{
-			if (i == 0 || s[i - 1] == c)
-				start = i;
-			while (s[i] && s[i] != c)
-				i++;
-			arr[j] = ft_substr(s, start, (i - start));
-			if (arr[j] == NULL)
-				return (0);
-			j++;
-		}
-		if (s[i])
+		while (s[i] && s[i] == c)
 			i++;
+		if (s[i] && !(s[i] == c))
+		{
+			words++;
+			while (s[i] && !(s[i] == c))
+				i++;
+		}
 	}
-	arr[j] = NULL;
-	return (1);
+	return (words);
+}
+
+static char	**free_memory(char **arr, size_t len)
+{
+	size_t	i;
+
+	i = 0;
+	while (i < len)
+		free(arr[i++]);
+	free(arr);
+	return (NULL);
+}
+
+static int	fill_word(char **arr, char const *s, size_t *i, char c)
+{
+	unsigned int	start;
+
+	start = (unsigned int)*i;
+	while (s[*i] && s[*i] != c)
+		(*i)++;
+	*arr = ft_substr(s, start, *i - start);
+	return ((*arr != NULL));
 }
 
 char	**ft_split(char const *s, char c)
 {
-	size_t	len;
 	char	**arr;
+	size_t	i;
+	size_t	j;
 
-	if (s == NULL)
+	arr = malloc(sizeof(char *) * (count_words(s, c) + 1));
+	if (!arr)
 		return (NULL);
-	len = ft_count_words(s, c);
-	arr = ft_allocate_array(len);
-	ft_fill_array(s, c, arr);
+	i = 0;
+	j = 0;
+	while (s[i])
+	{
+		while (s[i] && s[i] == c)
+			i++;
+		if (!s[i])
+			break ;
+		if (!fill_word(&arr[j], s, &i, c))
+			return (free_memory(arr, j));
+		j++;
+	}
+	arr[j] = NULL;
 	return (arr);
 }
 /*
@@ -89,7 +84,7 @@ char	**ft_split(char const *s, char c)
 int	main(void)
 {
 	char	str[] = "teste,abc,teste";
-	char	c = '\0';
+	char	c = ',';
 	char **total = ft_split(str, c);
 
 	size_t	i = 0;
