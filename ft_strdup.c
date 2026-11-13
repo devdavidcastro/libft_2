@@ -6,7 +6,7 @@
 /*   By: castro <castro@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/04 12:32:39 by castro            #+#    #+#             */
-/*   Updated: 2026/11/04 12:45:29 by castro           ###   ########.fr       */
+/*   Updated: 2026/11/13 11:54:05 by castro           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -31,14 +31,3 @@ char	*ft_strdup(const char *s)
 	arr[i] = '\0';
 	return (arr);
 }
-/*
-#include <stdio.h>
-int	main(void)
-{
-	char	name[] = "David";
-	char	*arr;
-
-	arr = ft_strdup(name);
-	printf("%s\n", arr);
-	return (0);
-}*/

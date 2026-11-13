@@ -6,7 +6,7 @@
 /*   By: castro <castro@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/05 12:38:13 by damuniz           #+#    #+#             */
-/*   Updated: 2026/11/12 14:52:00 by castro           ###   ########.fr       */
+/*   Updated: 2026/11/13 12:00:44 by castro           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -73,13 +73,3 @@ char	*ft_itoa(int n)
 	}
 	return (arr);
 }
-/*
-#include <stdio.h>
-int	main(void)
-{
-	printf("%s\n", ft_itoa(-1234));
-	printf("%s\n", ft_itoa(154444));
-	printf("%s\n", ft_itoa(-1213234));
-	printf("%s\n", ft_itoa(2222));
-	return (0);
-}*/

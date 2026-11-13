@@ -6,7 +6,7 @@
 /*   By: castro <castro@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/05 10:29:00 by damuniz           #+#    #+#             */
-/*   Updated: 2026/11/12 14:34:42 by castro           ###   ########.fr       */
+/*   Updated: 2026/11/13 12:00:15 by castro           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -79,19 +79,3 @@ char	**ft_split(char const *s, char c)
 	arr[j] = NULL;
 	return (arr);
 }
-/*
-#include <stdio.h>
-int	main(void)
-{
-	char	str[] = "teste,abc,teste";
-	char	c = ',';
-	char **total = ft_split(str, c);
-
-	size_t	i = 0;
-	while (total[i])
-	{
-		printf("%s\n", total[i]);
-		i++;
-	}
-	return (0);
-}*/

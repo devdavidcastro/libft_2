@@ -6,7 +6,7 @@
 /*   By: castro <castro@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/06 13:55:39 by castro            #+#    #+#             */
-/*   Updated: 2026/11/06 14:34:46 by castro           ###   ########.fr       */
+/*   Updated: 2026/11/13 12:03:48 by castro           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -18,11 +18,3 @@ void	ft_putendl_fd(char *s, int fd)
 	ft_putstr_fd(s, fd);
 	ft_putchar_fd('\n', fd);
 }
-/*
-int	main(void)
-{
-	ft_putendl_fd("Hello, World!", 1);
-	ft_putendl_fd("Testing stderr!", 2);
-	ft_putendl_fd("", 1);
-	return (0);
-}*/

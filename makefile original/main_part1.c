@@ -6,7 +6,7 @@
 /*   By: castro <castro@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/13 11:39:12 by castro            #+#    #+#             */
-/*   Updated: 2026/11/13 11:39:18 by castro           ###   ########.fr       */
+/*   Updated: 2026/11/13 11:54:28 by castro           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -179,5 +179,34 @@ int	main(void)
 	char	s2[] = "abcde";
 
 	printf("%d\n", ft_memcmp(s1, s2, 5));
+	return (0);
+}*/
+
+/*	ft_calloc
+
+int	main(void)
+{
+	char	*arr;
+
+	arr = calloc(5, 5);
+
+	int	i = 0;
+	while (i < 5)
+	{
+		printf("%d\n", arr[i]);
+		i++;
+	}
+	return (0);
+}*/
+
+/*	ft_strdup
+
+int	main(void)
+{
+	char	name[] = "David";
+	char	*arr;
+
+	arr = ft_strdup(name);
+	printf("%s\n", arr);
 	return (0);
 }*/

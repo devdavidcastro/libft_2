@@ -6,7 +6,7 @@
 /*   By: castro <castro@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/04 12:52:05 by castro            #+#    #+#             */
-/*   Updated: 2026/11/06 14:55:55 by castro           ###   ########.fr       */
+/*   Updated: 2026/11/13 11:57:09 by castro           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -41,14 +41,3 @@ char	*ft_substr(char const *s, unsigned int start, size_t len)
 	ft_strlcpy(arr, (s + start), len_sub + 1);
 	return (arr);
 }
-/*
-#include <stdio.h>
-int	main(void)
-{
-	char	alfa[] = "abcdefghijklmnopqrstuvwxyz";
-	char	*sub;
-
-	sub = ft_substr(alfa, 100, 5);
-	printf("%s\n", sub);
-	return (0);
-}*/

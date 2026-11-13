@@ -6,7 +6,7 @@
 /*   By: castro <castro@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/04 13:12:10 by castro            #+#    #+#             */
-/*   Updated: 2026/11/06 10:48:08 by castro           ###   ########.fr       */
+/*   Updated: 2026/11/13 11:58:19 by castro           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -38,15 +38,3 @@ char	*ft_strjoin(char const *s1, char const *s2)
 	arr[i] = '\0';
 	return (arr);
 }
-/*
-#include <stdio.h>
-int	main(void)
-{
-	char	str1[] = "David ";
-	char	str2[] = "Castro";
-	char	*new;
-
-	new = ft_strjoin(str1, str2);
-	printf("%s\n", new);
-	return (0);
-}*/

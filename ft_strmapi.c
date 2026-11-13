@@ -6,7 +6,7 @@
 /*   By: castro <castro@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/06 12:35:21 by castro            #+#    #+#             */
-/*   Updated: 2026/11/06 12:58:59 by castro           ###   ########.fr       */
+/*   Updated: 2026/11/13 12:01:51 by castro           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -32,19 +32,3 @@ char	*ft_strmapi(char const *s, char (*f)(unsigned int, char))
 	arr[i] = '\0';
 	return (arr);
 }
-/*
-char	ft_upper(unsigned int i, char c)
-{
-	(void)i;
-	return ((char)ft_toupper(c));
-}
-
-int	main(void)
-{
-	char	name[] = "david castro";
-	char	*rename;
-	rename = ft_strmapi(name, ft_upper);
-
-	printf("%s\n", rename);
-	return (0);
-}*/

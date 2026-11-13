@@ -6,7 +6,7 @@
 /*   By: castro <castro@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/04 13:49:20 by castro            #+#    #+#             */
-/*   Updated: 2026/11/06 15:48:27 by castro           ###   ########.fr       */
+/*   Updated: 2026/11/13 12:10:53 by castro           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -68,13 +68,3 @@ char	*ft_strtrim(char const *s1, char const *set)
 	arr[i] = '\0';
 	return (arr);
 }
-/*
-#include <stdio.h>
-int	main(void)
-{
-	char	name[] = "****David*****";
-	char	set[] = "*";
-
-	printf("%s\n", ft_strtrim(name, set));
-	return (0);
-}*/

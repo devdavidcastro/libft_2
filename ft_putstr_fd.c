@@ -6,7 +6,7 @@
 /*   By: castro <castro@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/06 13:49:26 by castro            #+#    #+#             */
-/*   Updated: 2026/11/06 14:06:38 by castro           ###   ########.fr       */
+/*   Updated: 2026/11/13 12:03:17 by castro           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -24,10 +24,3 @@ void	ft_putstr_fd(char *s, int fd)
 		i++;
 	}
 }
-/*
-int	main(void)
-{
-	ft_putstr_fd("Hello, World!", 1);
-	ft_putstr_fd("\nTesting", 2);
-	return (0);
-}*/

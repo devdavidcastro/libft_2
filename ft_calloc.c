@@ -6,7 +6,7 @@
 /*   By: castro <castro@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/03 15:15:21 by castro            #+#    #+#             */
-/*   Updated: 2026/11/13 11:33:50 by castro           ###   ########.fr       */
+/*   Updated: 2026/11/13 11:53:03 by castro           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -23,19 +23,3 @@ void	*ft_calloc(size_t n, size_t size)
 	ft_bzero(arr, (n * size));
 	return (arr);
 }
-/*
-#include <stdio.h>
-int	main(void)
-{
-	char	*arr;
-
-	arr = calloc(5, 5);
-
-	int	i = 0;
-	while (i < 5)
-	{
-		printf("%d\n", arr[i]);
-		i++;
-	}
-	return (0);
-}*/
