@@ -6,7 +6,7 @@
 /*   By: castro <castro@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/02 09:43:08 by damuniz           #+#    #+#             */
-/*   Updated: 2026/11/03 14:47:41 by castro           ###   ########.fr       */
+/*   Updated: 2026/11/13 11:22:07 by castro           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -29,14 +29,3 @@ size_t	ft_strlcpy(char *dst, const char *src, size_t size)
 	dst[i] = '\0';
 	return (len);
 }
-/*
-#include <stdio.h>
-int	main(void)
-{
-	char origem[100] = "David";
-	char dest[100] = "";
-
-	ft_strlcpy(dest, origem, 6);
-	printf("%s\n", dest);
-	return (0);
-}*/

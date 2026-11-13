@@ -6,7 +6,7 @@
 /*   By: castro <castro@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/03 14:12:38 by castro            #+#    #+#             */
-/*   Updated: 2026/11/03 14:45:26 by castro           ###   ########.fr       */
+/*   Updated: 2026/11/13 11:23:13 by castro           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -27,13 +27,3 @@ void	*ft_memchr(const void *s, int c, size_t n)
 	}
 	return (NULL);
 }
-/*
-#include <stdio.h>
-int	main(void)
-{
-	char	str[] = "abcdefgh";
-	char	c = 'e';
-
-	printf("%s\n", (char *)ft_memchr(str, c, 8));
-	return (0);
-}*/

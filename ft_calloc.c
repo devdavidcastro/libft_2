@@ -6,14 +6,14 @@
 /*   By: castro <castro@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/03 15:15:21 by castro            #+#    #+#             */
-/*   Updated: 2026/11/04 12:20:59 by castro           ###   ########.fr       */
+/*   Updated: 2026/11/13 11:33:50 by castro           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
 // Allocates memory for an array of elements and initializes all bytes to zero.
-void	*calloc(size_t n, size_t size)
+void	*ft_calloc(size_t n, size_t size)
 {
 	void	*arr;
 

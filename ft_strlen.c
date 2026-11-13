@@ -6,7 +6,7 @@
 /*   By: castro <castro@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/02 08:02:57 by castro            #+#    #+#             */
-/*   Updated: 2026/11/02 14:03:31 by castro           ###   ########.fr       */
+/*   Updated: 2026/11/13 10:43:53 by castro           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -23,10 +23,3 @@ size_t	ft_strlen(const char *str)
 	}
 	return (i);
 }
-/*
-#include <stdio.h>
-int	main(void)
-{
-	printf("%d\n", ft_strlen("Davi"));
-	return (0);
-}*/

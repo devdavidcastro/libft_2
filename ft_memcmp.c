@@ -6,7 +6,7 @@
 /*   By: castro <castro@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/03 14:55:16 by castro            #+#    #+#             */
-/*   Updated: 2026/11/03 15:09:27 by castro           ###   ########.fr       */
+/*   Updated: 2026/11/13 11:20:24 by castro           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -29,13 +29,3 @@ int	ft_memcmp(const void *s1, const void *s2, size_t n)
 		return (0);
 	return (ptr1[i] - ptr2[i]);
 }
-/*
-#include <stdio.h>
-int	main(void)
-{
-	char	s1[] = "abcd";
-	char	s2[] = "abcde";
-
-	printf("%d\n", ft_memcmp(s1, s2, 5));
-	return (0);
-}*/

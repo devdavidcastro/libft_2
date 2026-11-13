@@ -6,7 +6,7 @@
 #    By: castro <castro@student.42.fr>              +#+  +:+       +#+         #
 #                                                 +#+#+#+#+#+   +#+            #
 #    Created: 2026/11/01 13:07:45 by damuniz           #+#    #+#              #
-#    Updated: 2026/11/11 11:27:14 by castro           ###   ########.fr        #
+#    Updated: 2026/11/13 11:27:56 by castro           ###   ########.fr        #
 #                                                                              #
 # **************************************************************************** #
 
@@ -29,6 +29,7 @@ SRCS = ft_isalpha.c \
        ft_strlcpy.c \
        ft_strlcat.c \
        ft_strchr.c \
+	   ft_strrchr.c \
        ft_strncmp.c \
        ft_atoi.c \
        ft_strnstr.c \

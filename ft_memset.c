@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   ft_memset.c                                        :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: damuniz <damuniz@student.42.fr>            +#+  +:+       +#+        */
+/*   By: castro <castro@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/03 10:40:09 by damuniz           #+#    #+#             */
-/*   Updated: 2026/11/03 10:58:02 by damuniz          ###   ########.fr       */
+/*   Updated: 2026/11/13 11:11:58 by castro           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -27,13 +27,3 @@ void	*ft_memset(void *s, int c, size_t n)
 	}
 	return (s);
 }
-/*
-#include <stdio.h>
-int	main(void)
-{
-	char	s1[] = "aaaaaaaaaa";
-	
-	ft_memset(s1, '5', 5);
-	printf("%s\n", s1);
-	return (0);
-}*/

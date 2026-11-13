@@ -6,7 +6,7 @@
 /*   By: castro <castro@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/02 09:49:48 by damuniz           #+#    #+#             */
-/*   Updated: 2026/11/06 15:19:11 by castro           ###   ########.fr       */
+/*   Updated: 2026/11/13 11:21:36 by castro           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -35,13 +35,3 @@ size_t	ft_strlcat(char *dst, const char *src, size_t size)
 	dst[len_dest + i] = '\0';
 	return (original_len_dest + len_src);
 }
-/*
-int	main(void)
-{
-	char origem[100] = "123";
-	char dest[100] = "";
-
-	ft_strlcat(dest, origem, 3);
-	printf("%s\n", dest);
-	return (0);
-}*/

@@ -6,7 +6,7 @@
 /*   By: castro <castro@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/03 11:07:06 by damuniz           #+#    #+#             */
-/*   Updated: 2026/11/09 14:22:19 by castro           ###   ########.fr       */
+/*   Updated: 2026/11/13 11:22:56 by castro           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -26,18 +26,3 @@ void	ft_bzero(void *s, size_t n)
 		i++;
 	}
 }
-/*
-#include <stdio.h>
-int	main(void)
-{
-	char	s1[] = "aaaaaaaaaa";
-
-	ft_bzero(s1, 5);
-	int	i = 0;
-	while (i < 10)
-	{
-		printf("%c\n", s1[i]);
-		i++;
-	}
-	return (0);
-}*/
