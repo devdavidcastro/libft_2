@@ -6,12 +6,13 @@
 /*   By: castro <castro@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/03 09:14:48 by castro            #+#    #+#             */
-/*   Updated: 2026/11/13 11:22:19 by castro           ###   ########.fr       */
+/*   Updated: 2026/11/13 13:26:52 by castro           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
+// Searches for a substring within a string, up to a specified length.
 char	*ft_strnstr(const char *big, const char *little, size_t len)
 {
 	size_t	i;

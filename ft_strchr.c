@@ -6,7 +6,7 @@
 /*   By: castro <castro@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/02 14:34:12 by castro            #+#    #+#             */
-/*   Updated: 2026/11/13 11:28:42 by castro           ###   ########.fr       */
+/*   Updated: 2026/11/13 13:07:08 by castro           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -15,7 +15,7 @@
 // Locates a character in a string.
 char	*ft_strchr(const char *s, int c)
 {
-	int	i;
+	size_t	i;
 
 	i = 0;
 	while (s[i] && s[i] != (unsigned char)c)
@@ -27,13 +27,3 @@ char	*ft_strchr(const char *s, int c)
 	else
 		return (NULL);
 }
-/*
-#include <stdio.h>
-int	main(void)
-{
-	char	*name = "David";
-	char	c = 'i';
-
-	printf("%s\n", ft_strchr(name, c));
-	return (0);
-}*/

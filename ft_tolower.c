@@ -6,7 +6,7 @@
 /*   By: castro <castro@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/02 07:56:57 by castro            #+#    #+#             */
-/*   Updated: 2026/11/02 08:00:57 by castro           ###   ########.fr       */
+/*   Updated: 2026/11/13 12:57:56 by castro           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -18,12 +18,3 @@ int	ft_tolower(int c)
 		c += 32;
 	return (c);
 }
-/*
-#include <stdio.h>
-int	main(void)
-{
-	printf("%d\n", ft_tolower('A'));
-	printf("%d\n", ft_tolower('d'));
-	printf("%d\n", ft_tolower('4'));
-	return (0);
-}*/
