@@ -3,10 +3,10 @@
 #                                                         :::      ::::::::    #
 #    Makefile                                           :+:      :+:    :+:    #
 #                                                     +:+ +:+         +:+      #
-#    By: castro <castro@student.42.fr>              +#+  +:+       +#+         #
+#    By: damuniz <damuniz@student.42.fr>            +#+  +:+       +#+         #
 #                                                 +#+#+#+#+#+   +#+            #
 #    Created: 2026/11/01 13:07:45 by damuniz           #+#    #+#              #
-#    Updated: 2026/11/13 11:27:56 by castro           ###   ########.fr        #
+#    Updated: 2026/11/15 12:08:56 by damuniz          ###   ########.fr        #
 #                                                                              #
 # **************************************************************************** #
 
@@ -64,10 +64,8 @@ SRCS = ft_isalpha.c \
 
 OBJS = ${SRCS:.c=.o}
 
-.c.o:
+%.o:%.c libft.h
 	${CC} ${CFLAGS} -c $< -o $@
-
-$(OBJS): libft.h
 
 ${NAME}: ${OBJS}
 	ar rc ${NAME} ${OBJS}
@@ -75,15 +73,11 @@ ${NAME}: ${OBJS}
 all: ${NAME}
 
 clean:
-	${RM} ${OBJS} ${BONUS_OBJS}
+	${RM} ${OBJS}
 
 fclean: clean
 	${RM} ${NAME}
 
 re: fclean all
 
-BONUS_OBJS = ${BONUS_SRCS:.c=.o}
-bonus: ${OBJS} ${BONUS_OBJS}
-	ar rcs ${NAME} ${OBJS} ${BONUS_OBJS}
-
-.PHONY: all clean fclean re bonus
+.PHONY: all clean fclean re
