@@ -64,13 +64,13 @@ SRCS = ft_isalpha.c \
 
 OBJS = ${SRCS:.c=.o}
 
-%.o:%.c libft.h
-	${CC} ${CFLAGS} -c $< -o $@
+all: $(NAME)
 
-${NAME}: ${OBJS}
-	ar rc ${NAME} ${OBJS}
+$(NAME): $(OBJS)
+	ar rcs $(NAME) $(OBJS)
 
-all: ${NAME}
+%.o: %.c
+	$(CC) $(CFLAGS) -c $< -o $@
 
 clean:
 	${RM} ${OBJS}

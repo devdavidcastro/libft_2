@@ -17,6 +17,8 @@ void	*ft_calloc(size_t n, size_t size)
 {
 	void	*arr;
 
+	if (n != 0 && size > ((size_t) - 1) / n)
+		return (NULL);
 	arr = malloc(n * size);
 	if (arr == NULL)
 		return (NULL);
